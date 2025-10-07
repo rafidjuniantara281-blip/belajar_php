@@ -2,16 +2,31 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Formulir POST - Data Lengkap</title>
 </head>
 <body>
-    <form action = "post.php" method = "POST">
-        nama : <input type = "teks" name = "nama"/> <br>
-        nim : <input type = "teks" name = "nim"/> <br>
-        alamat : <input type = "teks" name = "alamat"/> <br>
-        tanggal lahir  : <input type = "date" name = "tanggal_lahir"/> <br>
-    <input type = "submit" value = "kirim"/>
-
+    <h2>Formulir Pengiriman Data (POST)</h2>
+    <form action="post.php" method="POST">
+        
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" required><br><br>
+        
+        <label for="alamat">Alamat:</label>
+        <input type="text" id="alamat" name="alamat" required><br><br>
+        
+        <label for="ttl">Tempat Tanggal Lahir:</label>
+        <input type="text" id="ttl" name="ttl" placeholder="Contoh: Purwokerto, 01-01-2000" required><br><br>
+        
+        <label for="hp">Nomor HP:</label>
+        <input type="text" id="hp" name="hp" required><br><br>
+        
+        <label for="nim">NIM:</label>
+        <input type="text" id="nim" name="nim" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <input type="submit" value="Kirim Data dengan POST">
+    </form>
 </body>
-</html> 
+</html>
